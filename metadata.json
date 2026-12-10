@@ -1,0 +1,6 @@
+{
+  "name": "University of East Capital 3D Map",
+  "description": "Interactive Photorealistic 3D Map and terrain explorer for University of East Capital and East Cairo, Egypt, powered by Google Maps Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
